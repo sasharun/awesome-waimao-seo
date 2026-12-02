@@ -139,6 +139,7 @@
 - [Google Rich Results Test](https://search.google.com/test/rich-results) — 谷歌官方工具，测试网页结构化数据能否生成富结果。
 - [Schema Markup Generator（Merkle）](https://technicalseo.com/tools/schema-markup-generator/) — 免费 JSON-LD 生成器，支持多种 Schema.org 类型，一键生成代码。
 - [Schema.org](https://schema.org/) — 结构化数据词汇标准的官方参考，查 Organization、Product、Offer、FAQ 等类型定义。
+- [Akii Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/schema-markup) - 在 Claude Code 中为外贸产品页生成并审查商品与报价结构化数据。
 - [TechnicalSEO.com 工具集](https://technicalseo.com/tools/) — Merkle 旗下免费技术 SEO 工具合集，含 schema、hreflang、robots 等。
 
 ---
