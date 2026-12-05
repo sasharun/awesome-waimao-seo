@@ -129,6 +129,7 @@
 - [Lumar（原 DeepCrawl）](https://www.lumar.io/) — 企业级云端爬虫，适合大型多语言站点的持续监控。
 - [GTmetrix](https://gtmetrix.com/) — 网页性能测速，结合 Lighthouse 给出加载瀑布图与优化项。
 - [Lighthouse（Chrome DevTools）](https://developer.chrome.com/docs/lighthouse/overview) — 谷歌出品的性能、SEO、无障碍综合评测引擎，可在 Chrome DevTools 内直接运行。
+- [Soft 404 Evidence Check](https://kit.chcbz.net/tools/soft-404-evidence-check/) — 本地比对迁站后已保存的响应，核查是否把缺页错误地返回为 HTTP 200。
 
 ---
 
