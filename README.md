@@ -73,7 +73,7 @@
 - [Google Trends](https://trends.google.com/trends/) — 免费查看关键词随时间 / 地区 / 品类的热度变化，判断季节性与新兴趋势。
 - [AnswerThePublic](https://answerthepublic.com/) — 把搜索词扩展成「谁 / 什么 / 为什么」等问题图谱，适合挖内容选题与长尾词。
 - [AlsoAsked](https://alsoasked.com/) — 抓取 Google People Also Ask 问题与意图聚类，适合做外贸内容大纲和 FAQ 选题。
-- [Keyword Surfer](https://surferseo.com/keyword-surfer-extension/) — 免费 Chrome 扩展，在 Google 搜索结果页实时显示搜索量与相关词。
+- [Keyword Surfer](https://surfer.ai/keyword-surfer-extension/) — 免费 Chrome 扩展，在 Google 搜索结果页实时显示搜索量与相关词。
 - [Ubersuggest](https://neilpatel.com/ubersuggest/) — 入门级工具，提供搜索量、关键词难度与内容创意，有免费额度可快速试用。
 - [Keywords Everywhere](https://keywordseverywhere.com/) — 浏览器扩展，在搜索引擎与多个站点上叠加显示关键词数据，按量付费。
 - [LowFruits](https://lowfruits.io/) — 批量分析 SERP 弱点与低竞争长尾词，适合新站寻找更容易排名的外贸内容机会。
