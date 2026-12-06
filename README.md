@@ -87,8 +87,6 @@
 - [Google Search Console](https://search.google.com/search-console/about) — 谷歌官方免费工具，监控收录、抓取、真实搜索查询、点击排名与 2026 生成式 AI 表现，外贸 SEO 必备入口。
 - [Google Search Central 文档](https://developers.google.com/search/docs) — 谷歌官方 SEO 指南与入门教程，讲清抓取、收录、最佳实践，最权威的入门蓝本。
 - [Google PageSpeed Insights](https://pagespeed.web.dev/) — 测网页加载性能与 Core Web Vitals（LCP / INP / CLS），给出可执行优化建议。
-- [Google Analytics 4](https://marketingplatform.google.com/about/analytics/) — 谷歌新一代免费分析平台，基于事件模型，追踪流量来源、行为与转化漏斗。
-- [Google Tag Manager](https://marketingplatform.google.com/about/tag-manager/) — 免费标签管理器，无需改代码即可部署 GA4、转化像素与各类追踪标签。
 
 ---
 
@@ -216,7 +214,6 @@ SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组�
 
 - [Google Analytics 4](https://marketingplatform.google.com/about/analytics/) — 事件模型分析平台，追踪流量来源、行为、转化漏斗与收入归因。
 - [Google Tag Manager](https://marketingplatform.google.com/about/tag-manager/) — 统一管理 GA4、广告转化、Clarity 等标签，带预览与版本控制。
-- [Microsoft Clarity](https://clarity.microsoft.com/) — 免费热图与会话录像，GDPR 就绪，可视化看用户在站内卡点。
 - [Matomo](https://matomo.org/) — 开源、可自托管的分析工具，数据所有权完全在自己手里，GA4 的隐私替代。
 - [Looker Studio](https://lookerstudio.google.com/) — 谷歌免费数据可视化，把 GA4、Search Console、广告数据汇总成一张看板。
 - [SEOTesting](https://seotesting.com/) — 基于 Search Console 与 GA4 数据做 SEO 实验、改版前后对比和 AI 搜索流量报告。
