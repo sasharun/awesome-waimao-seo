@@ -127,6 +127,7 @@
 - [Lumar（原 DeepCrawl）](https://www.lumar.io/) — 企业级云端爬虫，适合大型多语言站点的持续监控。
 - [GTmetrix](https://gtmetrix.com/) — 网页性能测速，结合 Lighthouse 给出加载瀑布图与优化项。
 - [Lighthouse（Chrome DevTools）](https://developer.chrome.com/docs/lighthouse/overview) — 谷歌出品的性能、SEO、无障碍综合评测引擎，可在 Chrome DevTools 内直接运行。
+- [Sitewalk](https://sitewalkseo.com/)：在 ChatGPT 里做技术 SEO 审计，按优先级列出问题，并定期复查提醒。
 
 ---
 
