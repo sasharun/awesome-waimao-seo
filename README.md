@@ -332,7 +332,7 @@ SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组�
 
 > 先免费用：[外贸网站谷歌体检](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo) · [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)（不用留资料）
 >
-> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)（48 小时内回复）· 📧 hello@modalcube.com · 💬 微信 gav1nq
+> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)（48 小时内回复）· 📧 qigaoxin@modalcube.com · 💬 微信 gav1nq
 
 扫码关注，外贸建站与 Google SEO 内容持续更新 👇
 
