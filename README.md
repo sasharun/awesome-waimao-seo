@@ -1,31 +1,19 @@
 # 外贸 Google SEO 与询盘获客资源大全 | Awesome Waimao Google SEO & Lead Generation
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-waimao-seo?style=social)](https://github.com/sasharun/awesome-waimao-seo) ![Last update](https://img.shields.io/badge/last%20update-2026--11-blue.svg)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg) [![Stars](https://img.shields.io/github/stars/sasharun/awesome-waimao-seo?style=social)](https://github.com/sasharun/awesome-waimao-seo) ![Last update](https://img.shields.io/badge/last%20update-2026--12-blue.svg)
 
 > 外贸独立站 / 官网的**谷歌 SEO、2026 AI 搜索（GEO / AI Overviews / AI Mode）与询盘获客**精选清单，持续更新。收录关键词调研、技术 SEO、结构化数据、外链建设、多语言 hreflang、询盘表单防垃圾、落地页优化、Google Ads / 社媒 / B2B 平台等当前可用工具与官方一手文档。欢迎 Star 收藏。
 
 ---
 
-## 📮 关于 & 建站服务
+## 📮 关于本清单
 
-我是 **Gavin**，**模酷科技（ModalCube）** 主理人，做外贸建站与谷歌获客。帮工厂与外贸团队搭建外贸独立站 / 询盘站 / 工厂官网，技术栈以 Next.js 与 WordPress 为主，从建站、技术 SEO / GEO 到询盘表单与数据追踪一条龙。
-
-**我提供的服务：**
-
-- 外贸独立站 / 品牌官网设计与开发（Next.js / WordPress）
-- 询盘站搭建：询盘表单、防垃圾、邮件 / CRM 通知一条龙
-- 工厂官网 / 制造业出海建站
-- Google SEO & GEO：站内技术 SEO、内容结构、关键词布局、结构化数据与外链规划
-- 多语言站点与 hreflang 国际化部署
-- Vercel / 云服务器部署、性能优化与 Core Web Vitals 调优
-
-> 📧 邮箱：xqi@live.com　💬 微信：gav1nq　🌐 作品集 / 案例：https://modalcube.com　📖 [外包建站避坑指南](https://modalcube.com/jianzhan-guide)
+由 **Gavin**（[模酷科技 ModalCube](https://modalcube.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo) 主理人，做外贸站和谷歌 SEO）维护。清单里的工具和官方文档足够你自己做；想找人做，看文末 [需要人帮你做？](#-需要人帮你做)。
 
 开源配套：
 - [nextjs-export-starter](https://github.com/sasharun/nextjs-export-starter) — Next.js 询盘站模板（双语 hreflang + JSON-LD + `llms.txt` + Resend 询盘）
 - [dulizhan-inquiry-checklist](https://github.com/sasharun/dulizhan-inquiry-checklist) — 有流量没询盘时的转化自查
 
-下面是我整理的精选资源，长期更新，欢迎 PR 补充。
 
 ---
 
@@ -38,6 +26,7 @@
 3. **技术不拖后腿** — 移动端可用、LCP / INP 达标、无整站 JS 白屏
 4. **多语言不打架** — 每种语言独立 URL + hreflang 成对 + `x-default`
 5. **询盘接得住** — 表单可达邮箱、配 Turnstile/honeypot 防垃圾、关键页都有 CTA（见 [转化清单](https://github.com/sasharun/dulizhan-inquiry-checklist)）
+6. **别把钱花在 Google 明说没用的事上** — `llms.txt`、把内容切成碎块、专门为 AI 改写文案，Google 官方都说对 Google 搜索（含 AI Overviews / AI Mode）没有作用（[官方指南](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)）
 
 ---
 
@@ -59,6 +48,7 @@
 - [❓ 常见问题(FAQ)](#-常见问题faq)
 - [🧰 补充资源包](#-补充资源包)
 - [🔗 相关清单](#-相关清单)
+- [🙋 需要人帮你做？](#-需要人帮你做)
 - [🤝 贡献](#-贡献)
 - [📈 Star History](#-star-history)
 - [📜 License](#-license)
@@ -87,6 +77,7 @@
 - [Google Search Console](https://search.google.com/search-console/about) — 谷歌官方免费工具，监控收录、抓取、真实搜索查询、点击排名与 2026 生成式 AI 表现，外贸 SEO 必备入口。
 - [Google Search Central 文档](https://developers.google.com/search/docs) — 谷歌官方 SEO 指南与入门教程，讲清抓取、收录、最佳实践，最权威的入门蓝本。
 - [Google PageSpeed Insights](https://pagespeed.web.dev/) — 测网页加载性能与 Core Web Vitals（LCP / INP / CLS），给出可执行优化建议。
+- 🌟 [外贸网站谷歌体检](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo) — 模酷做的免费小工具，不用注册：30 秒看收录页数、自动生成的 25 个海外买家词里你排第几、谁排在你前面。新站还没攒够 GSC 数据时可以先用它粗看。
 
 ---
 
@@ -107,14 +98,15 @@
 2026 年 Google 搜索最核心的变化是 **AI Overviews + AI Mode 全面铺开**，且官方在 **2026 年 8 月 31 日** 已将 Search Console 的**生成式 AI 表现报表与控制开关**向全球所有网站全量开放。谷歌官方的核心结论很明确：AI 搜索的检索增强（RAG）底层仍依托核心排名与质量系统，**扎实的传统 SEO + 不可替代的一手规格/检测/案例内容 = 最好的 GEO**，别花冤枉钱买所谓「黑科技 GEO 秘籍」。
 
 - [Google 生成式 AI 搜索优化指南（2026 官方）](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — 必读！讲清 RAG 机制、非同质化内容原则、商品/本地信息接入，以及直接辟谣常见 AEO/GEO 误区。
-- [GSC Search Generative AI 表现报表公告](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports) — 2026-08 起全球全量可用，在 GSC 内单独查看网站在 AI Overviews / AI Mode / Discover AI 中的展示数据。
-- [Search Generative AI Control（GSC 官方控制）](https://support.google.com/webmasters/answer/16908024) — 站点管理是否允许内容被 Google 生成式 AI 功能引用的官方设置文档。
+- [GSC Search Generative AI 表现报表公告](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports) — 2026-06-03 发布、2026-08-31 起全球全量可用，在 GSC 内单独查看网站在 AI Overviews / AI Mode / Discover AI 中的展示数据。
+- [GSC 生成式 AI 报表 12 月升级](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) · [Search Console API 开放 AI 表现数据](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms) — 2026-12 起可在 API 里批量拉 AI 展示数据，做自动化周报/看板用。
+- [Search Generative AI Control（GSC 官方控制）](https://support.google.com/webmasters/answer/16908024) — 站点管理是否允许内容被 Google 生成式 AI 功能引用的官方设置文档（2026-08-31 起对全球网站开放）。
 - [Google Search Central — AI Features](https://developers.google.com/search/docs/appearance/ai-features) — AI Overviews 与 AI Mode 的技术收录要求说明。
 - [Merchant Center AI Performance Insights](https://business.google.com/us/accelerate/announcements/ai-performance-insights/) — 电商/DTC 站追踪商品在 Google AI Mode 与 Gemini 对话中的发现与份额。
 - [Bing Webmaster Tools](https://www.bing.com/webmasters/about) — 免费必装！Bing 索引同时服务 Copilot 与多家 AI 搜索，配合 [IndexNow](https://www.indexnow.org/) 主动推送新页面。
-- [llms.txt 规范](https://llmstxt.org/) — 在站点根目录提供结构化 Markdown 导览文件，方便 AI Agent 与大模型快速定位核心产品与文档页（作为补充，不能替代正常 HTML 抓取）。
+- [llms.txt 规范](https://llmstxt.org/) — 在站点根目录放一份 Markdown 导览，给**部分** AI Agent / 工具用。注意：Google 官方明确 **Google 搜索不读 llms.txt**，做了不加分也不减分（[来源](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)），别为它单独付费。
 - [Google Indexing API](https://developers.google.com/search/apis/indexing-api/v3/quickstart) — 仅限 JobPosting / BroadcastEvent 类型，**普通外贸网页不要滥用**；新站老实做 GSC 网址检查 + sitemap + 优质内链。
-- [FactoryBase](https://factorybase.ai) — 工厂目录站，GEO 落地比较完整的一个实例：答案胶囊 + 买家 FAQ + JSON-LD + `llms.txt` + MCP server，可参考其面向 AI 搜索的页面信息架构。
+- [FactoryBase](https://factorybase.ai) — 工厂目录站（模酷开发的项目），面向 AI 搜索的页面信息架构示例：答案胶囊 + 买家 FAQ + JSON-LD + `llms.txt` + MCP server（其中 `llms.txt`/MCP 是给其他 AI 工具用的，不影响 Google 排名）。
 
 ---
 
@@ -132,7 +124,9 @@
 
 ## 结构化数据与富结果
 
-结构化数据让产品、规格、企业实体、FAQ 在 Google 与 AI 搜索中更容易被准确解析。
+结构化数据让产品、规格、企业实体在 Google 与 AI 搜索中更容易被准确解析。外贸站优先做 `Organization` + `Product`/`Offer` + `BreadcrumbList`。
+
+> ⚠️ 2026 变化：Google 已从 2026 年 5 月起**不再展示 FAQ 富结果**，相关文档也已删除（[官方更新记录](https://developers.google.com/search/updates)）。FAQ 内容照样写给买家看，但别再指望 FAQ 标记带来搜索结果里的折叠问答。
 
 - [Google Rich Results Test](https://search.google.com/test/rich-results) — 谷歌官方工具，测试网页结构化数据能否生成富结果。
 - [Schema Markup Generator（Merkle）](https://technicalseo.com/tools/schema-markup-generator/) — 免费 JSON-LD 生成器，支持多种 Schema.org 类型，一键生成代码。
@@ -151,7 +145,7 @@
 - [TranslatePress](https://translatepress.com/) — 前端可视化翻译，边看边改，自动生成 hreflang 与可索引的多语言页面。
 - [Aleyda Solis Hreflang 生成器](https://www.aleydasolis.com/en/seo-resources-tools/hreflang-tags-generator/) — 国际 SEO 专家 Aleyda Solis 的免费 hreflang 标签生成工具。
 - [TechnicalSEO Hreflang 工具](https://technicalseo.com/tools/hreflang/) — 生成并校验 hreflang 标签，避免漏掉自引用与 `x-default`。
-- 🌟 多语言站的 hreflang 与子目录 / 子域结构是常见踩坑点，我用 Next.js 做多语言 SEO 站时会按市场规划目录与 hreflang，案例见 [modalcube.com](https://modalcube.com)。
+- 🌟 hreflang 配完，用 GSC「网址检查」看各语言页里 **Google 选定的规范网址**是不是它自己（被并到英文页就说明 hreflang/canonical 打架了），再用上面的工具查成对与自引用。注：GSC 旧的“国际定位”报告已于 2022 年停用，别再找它。
 
 ---
 
@@ -162,8 +156,9 @@
 - [Ahrefs Backlink Checker](https://ahrefs.com/backlink-checker) — 免费查任意域名的反链概况与外链质量，做竞品外链分析的起点。
 - [Hunter.io](https://hunter.io/) — 查找并验证目标网站的联系邮箱，做 outreach 与客座投稿必备。
 - [BuzzStream](https://www.buzzstream.com/) — 外链 outreach 与关系管理工具，批量管理邮件、跟进与回复率。
-- [Featured（原 HARO）](https://featured.com/) — 记者征集专家观点的平台，回答问题以换取高权威媒体引用与外链（已接手并整合原 HARO 品牌）。
-- [Connectively](https://connectively.us/) — Featured 旗下的记者-专家对接平台，提供媒体问答与引述机会。
+- [HARO（Help a Reporter Out）](https://www.helpareporter.com/) — 老牌记者征集专家观点的每日邮件，回答问题换媒体引用与外链；现页面标注由 Featured 提供支持。
+- [Featured](https://featured.com/) — 专家观点投稿 + HARO 等媒体机会汇总监控，适合批量找 PR 外链机会。
+- [Connectively](https://connectively.us/) — 记者-专家对接平台（HARO 官网推荐的配套平台），提供媒体问答与引述机会。
 - [Qwoted](https://www.qwoted.com/) — 连接专家与记者 / 媒体的 PR 平台，B2B、科技、金融领域机会多，适合做数字 PR 与背书链接。
 
 ---
@@ -238,15 +233,17 @@ SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组�
 
 ### 外贸网站用什么程序做比较好？
 
-主流是两条路：**WordPress** 上手快、插件生态成熟（WPForms、WPML、Rank Math 等），适合内容型与中小外贸站；**Next.js** 等现代框架性能与 Core Web Vitals 更好、谷歌 SEO 上限高，适合追求速度与品牌质感的外贸独立站。外包建站前建议先看 [外包建站避坑指南](https://modalcube.com/jianzhan-guide)。
+主流是两条路：**WordPress** 上手快、插件生态成熟（WPForms、WPML、Rank Math 等），适合内容型与中小外贸站；**Next.js** 等现代框架性能与 Core Web Vitals 更好、谷歌 SEO 上限高，适合追求速度与品牌质感的外贸独立站。外包建站前建议先看 [外包建站避坑指南](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)。
 
 ### 2026 年 Google AI Overviews 和 AI Mode 会把外贸 SEO 流量吸干吗？怎么做 GEO？
 
-信息型泛词（例如「What is CNC machining」）的点击确实被 AI 摘要分流了不少，但**高采购意图词（型号、定制能力、认证标准、供应商对比）的买家依然会点进官网核实细节并发询盘**。GEO 的核心不是搞玄学标签，而是：① 保持扎实的技术 SEO 与高抓取性；② 写**AI 自己编不出来的一手信息**（实测公差参数、MOQ、交期、真实测试报告、应用案例表格）；③ 打好 Organization / Product JSON-LD，并在 GSC 新上线的 Generative AI 报表里持续追踪。
+（Google 官方立场一句话：“为生成式 AI 搜索优化就是为搜索优化，所以仍然是 SEO”——[来源](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)。）
+
+信息型泛词（例如「What is CNC machining」）的点击确实被 AI 摘要分流了不少，但**高采购意图词（型号、定制能力、认证标准、供应商对比）的买家依然会点进官网核实细节并发询盘**。GEO 的核心不是搞玄学标签，而是：① 保持扎实的技术 SEO 与高抓取性；② 写**AI 自己编不出来的一手信息**（实测公差参数、MOQ、交期、真实测试报告、应用案例表格）；③ 打好 Organization / Product JSON-LD，并在 GSC 的 Generative AI 报表里持续追踪。官方明确**不需要**做的：`llms.txt`、把内容切成小块、为 AI 专门改写文案、刻意堆长尾词——有人拿这些卖“GEO 套餐”，可以直接拒绝。
 
 ### 外贸建站大概多少钱？
 
-区间很大：模板套站 / 简单展示站从几千元起；带询盘表单、多语言、SEO 基础优化的定制站通常在一两万到数万元；复杂的多语言电商或工厂站更高。建议先明确「要不要靠谷歌 SEO 长期获客」，再决定预算分配。
+区间很大，取决于页面量、多语言和功能。一个公开报价参考：模酷标准外贸站 15,000 元含税、约 4 周上线，谷歌 SEO 2,000 元/月起（[价格明细](https://modalcube.com/waimao-jianzhan?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)）。建议先明确「要不要靠谷歌 SEO 长期获客」，再决定预算分配；外包前先过一遍 [避坑指南](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)。
 
 ### 外贸 Google SEO 一般多久能看到效果？
 
@@ -295,6 +292,7 @@ SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组�
 - [出海建站与品牌出海资源大全](https://github.com/sasharun/awesome-chuhai-jianzhan)
 - [外贸独立站资源大全](https://github.com/sasharun/awesome-waimao-dulizhan)
 - [工厂官网与制造业出海建站资源大全](https://github.com/sasharun/awesome-gongchang-website)
+- [工厂获客与制造业出海获客资源大全](https://github.com/sasharun/awesome-gongchang-huoke)
 
 ---
 
@@ -322,11 +320,19 @@ SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组�
 
 ---
 
-## 需要定制外贸站 / 询盘站 / 工厂站？
+## 🙋 需要人帮你做？
 
-外贸独立站、询盘站或工厂官网，从建站到 Google SEO / GEO 与询盘追踪，欢迎联系聊需求。
+清单够你自己做。想省事的话，模酷可以帮你做，价格公开（以[官网](https://modalcube.com/guge-seo?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)为准）：
 
-> 📧 邮箱：xqi@live.com　💬 微信：gav1nq　🌐 作品集 / 案例：https://modalcube.com
+| 服务 | 价格 / 周期 |
+|---|---|
+| 谷歌 SEO（月报用 Search Console 数据列收录、曝光、点击和排名，按月付、可随时停） | 2,000 元/月起 |
+| 老站技术整改 | 3,800 元 |
+| 标准外贸站（Next.js，英文，源码和账号归你） | 15,000 元含税，约 4 周上线 |
+
+> 先免费用：[外贸网站谷歌体检](https://modalcube.com/check?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo) · [《外包建站避坑指南》](https://modalcube.com/jianzhan-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)（不用留资料）
+>
+> 联系：[提交项目询单](https://modalcube.com/contact?utm_source=github&utm_medium=readme&utm_campaign=awesome-waimao-seo)（48 小时内回复）· 📧 hello@modalcube.com · 💬 微信 gav1nq
 
 扫码关注，外贸建站与 Google SEO 内容持续更新 👇
 
