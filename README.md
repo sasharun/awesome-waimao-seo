@@ -200,6 +200,7 @@ SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组�
 - [Made-in-China](https://www.made-in-china.com/) — 面向工业品与制造业的 B2B 平台，适合工厂出海获客。
 - [ThomasNet](https://www.thomasnet.com/) — 北美工业品采购平台，适合机械、零部件、工业供应商。
 - [Meta Business / Ads](https://business.facebook.com/) — Facebook / Instagram 广告与主页，适合品牌曝光与再营销。
+- [SeedTopic](https://seedtopic.com/home) — 面向出海 SaaS、AI 工具与跨境电商品牌的自助 Reddit 营销与版规预检平台，支持发帖前自动检查 Subreddit 版规与透明报价、独立登出态公网可见性核验及 48 小时删帖自动退分。
 
 ---
 
