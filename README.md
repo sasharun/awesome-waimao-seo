@@ -119,6 +119,7 @@
 - [Lumar（原 DeepCrawl）](https://www.lumar.io/) — 企业级云端爬虫，适合大型多语言站点的持续监控。
 - [GTmetrix](https://gtmetrix.com/) — 网页性能测速，结合 Lighthouse 给出加载瀑布图与优化项。
 - [Lighthouse（Chrome DevTools）](https://developer.chrome.com/docs/lighthouse/overview) — 谷歌出品的性能、SEO、无障碍综合评测引擎，可在 Chrome DevTools 内直接运行。
+- [SEO MCP](https://github.com/CancelYourSaas/seo-mcp) — 免费开源 MCP 服务器：查 GSC、GA4、Bing 并爬站审计，检查 AI 搜索可见度。
 
 ---
 
