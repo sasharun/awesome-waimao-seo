@@ -212,6 +212,7 @@ SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组�
 - [Matomo](https://matomo.org/) — 开源、可自托管的分析工具，数据所有权完全在自己手里，GA4 的隐私替代。
 - [Looker Studio](https://lookerstudio.google.com/) — 谷歌免费数据可视化，把 GA4、Search Console、广告数据汇总成一张看板。
 - [SEOTesting](https://seotesting.com/) — 基于 Search Console 与 GA4 数据做 SEO 实验、改版前后对比和 AI 搜索流量报告。
+- [Google Search Console Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/google-search-console) — 通过 Google OAuth 按国家只读查询搜索表现，并核对语言页索引。
 
 ---
 
