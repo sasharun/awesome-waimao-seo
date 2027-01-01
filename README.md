@@ -193,6 +193,7 @@
 SEO 是长期慢热，付费与平台渠道则能快速补充询盘流量，组合使用效果最好。
 
 - [Google Ads](https://ads.google.com/) — 谷歌搜索与展示广告，直接抓「找供应商 / 找产品」的高意图查询，Performance Max 适合全渠道。
+- [QueryLatch](https://github.com/not1103/querylatch) — 用询盘搜索词对照谷歌广告三种否定匹配，检查买家询价是否被拦截。
 - [LinkedIn / Sales Navigator](https://business.linkedin.com/sales-solutions/sales-navigator) — B2B 获客核心，精准筛选目标公司决策者，做内容与 outreach。
 - [Snov.io](https://snov.io/) — B2B 邮箱查找、验证与自动化外联平台，适合配合 LinkedIn 做外贸客户开发。
 - [阿里巴巴国际站](https://www.alibaba.com/) — 交易型 B2B 平台，直接获取海外买家询盘，适合标品与批发品类。
